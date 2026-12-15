@@ -1,0 +1,71 @@
+/* ===== Charte graphique : Dar Zitouna ===== */
+:root{
+  --bleu:#14466b;      /* bleu de Sidi Bou Saïd */
+  --bleu-nuit:#0c2c45;
+  --harissa:#b8321f;   /* rouge harissa */
+  --olive:#6b7a2f;
+  --sable:#f6efe3;
+  --encre:#1d2630;
+  --bs-primary:var(--bleu);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Figtree',sans-serif;color:var(--encre);background:#fff;line-height:1.65}
+h1,h2,h3,h4,h5,.navbar-brand{font-family:'Fraunces',serif;font-weight:700;letter-spacing:-.01em}
+
+/* Navbar */
+.navbar{background:var(--bleu-nuit)}
+.navbar-brand{color:#fff!important;font-size:1.5rem}
+.navbar-brand span{color:#f0b429}
+.nav-link{color:#dbe6ef!important;font-weight:500}
+.nav-link:hover,.nav-link.active{color:#fff!important;border-bottom:2px solid #f0b429}
+
+/* Boutons */
+.btn-harissa{background:var(--harissa);border-color:var(--harissa);color:#fff;font-weight:600;padding:.7rem 1.6rem}
+.btn-harissa:hover{background:#962816;border-color:#962816;color:#fff}
+.btn-outline-clair{border:2px solid #fff;color:#fff;font-weight:600;padding:.7rem 1.6rem}
+.btn-outline-clair:hover{background:#fff;color:var(--bleu-nuit)}
+
+/* Hero */
+.hero{
+  background:
+    linear-gradient(rgba(12,44,69,.82),rgba(12,44,69,.82)),
+    repeating-linear-gradient(45deg,#14466b 0 14px,#103a58 14px 28px);
+  color:#fff;padding:7rem 0 6rem}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.1}
+.hero p.lead{max-width:34rem;color:#dbe6ef}
+.page-titre{background:var(--bleu-nuit);color:#fff;padding:3.5rem 0}
+.page-titre p{color:#c4d3e0;margin:0}
+
+section{padding:4.5rem 0}
+.fond-sable{background:var(--sable)}
+.titre-section{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:.6rem}
+.sous-titre{color:#5b6670;max-width:38rem}
+
+/* Cartes */
+.carte-plat{border:0;border-radius:.25rem;border-top:4px solid var(--harissa);box-shadow:0 1px 0 rgba(0,0,0,.08),0 8px 24px -12px rgba(12,44,69,.35)}
+.carte-plat .pastille{width:3.2rem;height:3.2rem;border-radius:50%;display:grid;place-items:center;font-size:1.6rem;background:var(--sable)}
+.prix{font-family:'Fraunces',serif;font-weight:700;color:var(--harissa);font-size:1.25rem}
+.carte-plat:nth-child(even){border-top-color:var(--olive)}
+
+/* Carrousel */
+.carousel-item{min-height:280px}
+.slide{padding:3.5rem 1rem;color:#fff;min-height:280px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.slide h3{font-size:2rem}
+.slide-1{background:var(--harissa)} .slide-2{background:var(--olive)} .slide-3{background:var(--bleu)}
+
+/* Horaires */
+.horaires li{display:flex;justify-content:space-between;border-bottom:1px dashed #c9bfae;padding:.45rem 0}
+
+/* Formulaire */
+.form-control,.form-select{border-radius:.25rem;padding:.7rem .9rem}
+.form-control:focus,.form-select:focus{border-color:var(--bleu);box-shadow:0 0 0 .2rem rgba(20,70,107,.2)}
+
+/* Footer */
+footer{background:var(--bleu-nuit);color:#c4d3e0;padding:3rem 0 1.5rem}
+footer h5{color:#fff}
+footer a{color:#f0b429;text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:575.98px){.hero{padding:4.5rem 0 3.5rem}section{padding:3rem 0}}
